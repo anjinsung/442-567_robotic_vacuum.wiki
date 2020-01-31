@@ -20,3 +20,7 @@ https://www.dell.com/support/article/kr/ko/krbsd1/sln306327/linux-%EB%B6%80%ED%8
 우분투 부팅시 GRUB 모드 진입 방법 
 
 https://platformengineer.tistory.com/47
+
+결과 화면
+
+![](https://user-images.githubusercontent.com/52625568/73530426-d08f8200-445b-11ea-9a74-fea4c882b904.png)
