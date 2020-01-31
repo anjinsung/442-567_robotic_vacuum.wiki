@@ -11,7 +11,7 @@ https://geeksvoyage.com/raspberry%20pi/install-pi-wo-monitor/
 
 https://jeongwookie.github.io/2019/05/21/190521-ubuntu-install-usb/
 
- + 외장하드로 부팅 하기 위해서는 BIOS에 진입하여 부팅 순서(USB Hard disk를 최상위로)와 부팅 모드 (LEGACY -> UEFI)를 변경해주어야함
+ ~ 외장하드로 부팅 하기 위해서는 BIOS에 진입하여 부팅 순서(USB Hard disk를 최상위로)와 부팅 모드(LEGACY -> UEFI)를 변경해주어야함
 
 우분투 설치 중/후 프리징 현상 해결법
 
