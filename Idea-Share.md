@@ -8,3 +8,6 @@
   
 > scenario
 >> ![시나리오랑 돌발상황 적어본것](https://github.com/RDCPP/442-567_robotic_vacuum/blob/master/wiki/%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4.jpg)  
+
+> function
+>> ![함수 정리 1차](https://github.com/RDCPP/442-567_robotic_vacuum/blob/master/wiki/%ED%95%A8%EC%88%98%EC%A0%95%EB%A6%AC.jpg)
