@@ -3,6 +3,8 @@
 >> 도커를 사용할지에 따라서 os 결정에 영향을 줄것같음 ubuntu는 도커 사용 시 좀 설정을 해야하는데 라즈비안은 사용에 쉽다고함  
 >> 라즈비안과 비교하여 IOT용 ubuntu는 아직 사용자가 많지 않아 정보를 찾는데 한계가 있음  
 >> 아두이노 무게 센서를 이용하여 쓰레기 및 머리카락 양을 구별하는게 어떤가?(영상을 통해 보면 생각보다 상세하게 무게를 측정하는것으로 보임)  
+>> 무게 측정 모듈도 있는거 같음 사서 하면 좋을거 같음  
+>> 나침반 모듈을 장착하여 길 찾고 장애물 회피하는데 도움을 받을 수 있을거 같음  
   
 > scenario
->> ![시나리오랑 돌발상황 적어본것](https://github.com/RDCPP/442-567_robotic_vacuum/blob/master/wiki/%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4.jpg)
+>> ![시나리오랑 돌발상황 적어본것](https://github.com/RDCPP/442-567_robotic_vacuum/blob/master/wiki/%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4.jpg)  
