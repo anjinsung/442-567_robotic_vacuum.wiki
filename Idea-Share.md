@@ -5,4 +5,4 @@
 >> 아두이노 무게 센서를 이용하여 쓰레기 및 머리카락 양을 구별하는게 어떤가?(영상을 통해 보면 생각보다 상세하게 무게를 측정하는것으로 보임)  
   
 > scenario
->> - 
+>> ![시나리오랑 돌발상황 적어본것](https://github.com/RDCPP/442-567_robotic_vacuum/blob/master/wiki/%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4.jpg)
