@@ -11,3 +11,6 @@
 
 > function
 >> ![함수 정리 1차](https://github.com/RDCPP/442-567_robotic_vacuum/blob/master/wiki/%ED%95%A8%EC%88%98%EC%A0%95%EB%A6%AC.jpg)
+>> ![함수 정리 2차](https://github.com/RDCPP/442-567_robotic_vacuum/blob/master/wiki/%ED%95%A8%EC%88%98%EC%A0%95%EB%A6%AC2.jpg)  
+>> 1차라 다르게 제대로 한번 묶어봄  
+>> 몇가지 이동에 관한것들이 다른 함수에 있어서 이동으로 옮겨봄 이슈로 피드백 남겨주면 좋을듯
