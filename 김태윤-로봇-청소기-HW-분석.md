@@ -56,6 +56,8 @@ https://syonyk.blogspot.com/2018/12/roomba-i7-teardown-with-the-waving-cat.html
 
 http://magazine.hellot.net/magz/article/articleDetail.do?flag=all&showType=showType1&articleId=ARTI_000000000038297&articleAllListSortType=sort_1&page=1&selectYearMonth=200707&subCtgId=
 
+
+
 ## 청소기 특허 자료 내용 정리
 
 청소기 특허 자료 링크
