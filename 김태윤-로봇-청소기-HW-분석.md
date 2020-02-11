@@ -67,3 +67,15 @@ https://patents.google.com/patent/WO2017200345A1/ko
 내용 정리 링크
 
 https://drive.google.com/open?id=1YeuM2isiRc6mxUg0_Gu14oBUbcgHgWDo
+
+
+
+## 로봇 청소기 하드웨어 블럭 다이어그램 자료 링크
+
+https://www.st.com/en/applications/home-and-professional-appliances/robot-vacuum-cleaners.html
+
+https://toshiba.semicon-storage.com/ap-en/semiconductor/application/robot-cleaner.html
+
+https://e2e.ti.com/blogs_/b/analogwire/archive/2019/07/17/understanding-the-world-of-vacuum-robots-with-motor-drivers
+
+https://www.microchip.com/design-centers/motor-control-and-drive/applications/robot-vacuum-cleaner
