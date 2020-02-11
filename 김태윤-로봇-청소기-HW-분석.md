@@ -38,10 +38,6 @@
 
 지자기 센서 - https://www.rohm.co.kr/electronics-basics/sensors/sensor_what2
 
-### 로봇청소기 본체의 구조 정리 링크 *중요 (로봇 청소기 특허자료)
-
-https://patents.google.com/patent/WO2017200345A1/ko
-
 ### 그 외 참고자료
 
 유튜브 링크
@@ -59,3 +55,13 @@ https://www.xiaomitoday.com/xiaomi-mi-robot-vacuum-disassembled/
 https://syonyk.blogspot.com/2018/12/roomba-i7-teardown-with-the-waving-cat.html
 
 http://magazine.hellot.net/magz/article/articleDetail.do?flag=all&showType=showType1&articleId=ARTI_000000000038297&articleAllListSortType=sort_1&page=1&selectYearMonth=200707&subCtgId=
+
+## 청소기 특허 자료 내용 정리
+
+청소기 특허 자료 링크
+
+https://patents.google.com/patent/WO2017200345A1/ko
+
+내용 정리 링크
+
+https://drive.google.com/open?id=1YeuM2isiRc6mxUg0_Gu14oBUbcgHgWDo
