@@ -24,3 +24,19 @@ https://platformengineer.tistory.com/47
 결과 화면
 
 ![](https://user-images.githubusercontent.com/52625568/73530426-d08f8200-445b-11ea-9a74-fea4c882b904.png)
+
+# Install ros-melodic on raspberry pi 4
+
+https://www.seeedstudio.com/blog/2019/08/01/installing-ros-melodic-on-raspberry-pi-4-and-rplidar-a1m8/
+
+윗 글의 스텝 3까지 진행
+
+# Install Arduino IDE on Raspberry pi and set up for rosserial
+
+랩탑에서 아두이노 설치파일 다운로드 - https://www.arduino.cc/en/main/software
+
+scp커맨드로 랩탑에서 라즈베리 파이로 아두이노 설치파일(tar형식 파일) 전송
+
+https://makeit402.blogspot.com/2017/08/How-to-install-arduino-IDE-on-raspberry-pi.html
+
+윗 글(링크)에서 설치파일 다운로드 후의 과정부터 설치 진행
