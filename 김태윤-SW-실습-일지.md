@@ -31,9 +31,13 @@ https://www.seeedstudio.com/blog/2019/08/01/installing-ros-melodic-on-raspberry-
 
 윗 글의 스텝 3까지 진행
 
-# Install Arduino IDE on Raspberry pi and set up for rosserial
+# Install Arduino IDE on Raspberry pi and set up for rosserial (오류가 많아서 갱신중)
+
+라즈베리파이에서 라즈비안 버전 확인 - https://toytvstory.tistory.com/1564
 
 랩탑에서 아두이노 설치파일 다운로드 - https://www.arduino.cc/en/main/software
+
+    for older version - https://www.arduino.cc/en/Main/OldSoftwareReleases
 
 scp커맨드로 랩탑에서 라즈베리 파이로 아두이노 설치파일(tar형식 파일) 전송
 
