@@ -59,3 +59,7 @@ scp커맨드로 랩탑에서 라즈베리 파이로 아두이노 설치파일(ta
     cd ~/Arduino/libraries/
     rm -rf ros_lib
     rosrun rosserial_arduino make_libraries.py 
+
+# Raspberry pi VNC Setting
+
+link : https://websetnet.net/ko/remote-desktop-xrdp-raspberry-pi-monitor-ubuntu-desktop-remmina-wlan/
