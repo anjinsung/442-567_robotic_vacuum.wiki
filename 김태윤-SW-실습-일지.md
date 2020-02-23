@@ -37,23 +37,25 @@ https://www.seeedstudio.com/blog/2019/08/01/installing-ros-melodic-on-raspberry-
 
 랩탑에서 아두이노 설치파일 다운로드 - https://www.arduino.cc/en/main/software
 
-    아두이노 설치파일 이전 버전 링크 - https://www.arduino.cc/en/Main/OldSoftwareReleases
+아두이노 설치파일 이전 버전 링크 - https://www.arduino.cc/en/Main/OldSoftwareReleases
 
 scp커맨드로 랩탑에서 라즈베리 파이로 아두이노 설치파일(tar형식 파일) 전송
 
 압축파일 압축풀고 압축 푼 디렉토리내 라이브러리 디렉토리 경로 확인
 
 자신이 지정해준 캣킨 폴더 내에서 아래 커맨드 차례로 실행
-catkin_make
-echo "source $HOME/catkin_ws/devel/setup.bash" >> ~/.bashrc
-cd src
-sudo git clone https://github.com/ros-drivers/rosserial.git
-cd ..
-catkin_make
 
-# catkin_make install -> 오류로 인해 커맨드 실행 실패 했으나 rosserial 패키지 설치에는 성공
+    catkin_make
+    echo "source $HOME/catkin_ws/devel/setup.bash" >> ~/.bashrc
+    cd src
+    sudo git clone https://github.com/ros-drivers/rosserial.git
+    cd ..
+    catkin_make
+
+    # catkin_make install -> 오류로 인해 커맨드 실행 실패 했으나 rosserial 패키지 설치에는 성공
 
 위에서 압축을 풀어준 아두이노 디렉토리에서 아래 커맨드 차례로 실행
-cd ~/Arduino/libraries/
-rm -rf ros_lib
-rosrun rosserial_arduino make_libraries.py 
+
+    cd ~/Arduino/libraries/
+    rm -rf ros_lib
+    rosrun rosserial_arduino make_libraries.py 
