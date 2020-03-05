@@ -70,4 +70,34 @@ link : https://hagler.tistory.com/147?category=747729
 
 + bashrc 설정도 변경해주면 좋음
 
-링크 : http://enssionaut.com/xe/board_robotics/812
+라즈베리파이 터미널에서 텍스트 편집기로 bashrc 파일 열어서 (예 : $ gedit ~/.bashrc)  맨 마지막 줄에
+
+    pi@raspberry$export ROS_HOSTNAME=raspberry아이피
+    pi@raspberry$export ROS_MASTER_URI=http://raspberry아이피:11311
+    pi@raspberry$roscore
+
+추가시키면 이후에 터미널 열때 값 적용됨
+
+참고 링크 : http://enssionaut.com/xe/board_robotics/812
+
+# Communication between Raspberry Pi and PC (ROS)
+
+rosserial helloworld! 에서 링크한 글의 내용 이후로 진행됨
+
+자신의 데스크탑에서 라즈베리에서 실행시킨 ros 상의 토픽값을 받아올 수 있게 함
+
+데스크탑에서
+
+1. $ roscore 로 ros 실행
+
+2. 새 터미널 열고 
+
+    $ export ROS_MASTER_URI=http://raspberry아이피:11311
+
+3. 이후에 $ rostopic list 를 해보면
+
+라즈베리에서 보이던 토픽리스트들이 동일하게 보임
+
+이 상태에서 라즈베리에서 했던 것 처럼 $ rostopic echo chatter 를 하면 
+
+![](https://user-images.githubusercontent.com/52625568/75986429-6c1b8300-5f31-11ea-8a27-864998aa5984.png)
