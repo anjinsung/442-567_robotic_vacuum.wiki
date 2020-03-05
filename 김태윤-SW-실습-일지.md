@@ -68,5 +68,6 @@ link : https://websetnet.net/ko/remote-desktop-xrdp-raspberry-pi-monitor-ubuntu-
 
 link : https://hagler.tistory.com/147?category=747729
 
-result
++ bashrc 설정도 변경해주면 좋음
 
+링크 : http://enssionaut.com/xe/board_robotics/812
