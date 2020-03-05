@@ -101,3 +101,5 @@ rosserial helloworld! 에서 링크한 글의 내용 이후로 진행됨
 이 상태에서 라즈베리에서 했던 것 처럼 $ rostopic echo chatter 를 하면 
 
 ![](https://user-images.githubusercontent.com/52625568/75986429-6c1b8300-5f31-11ea-8a27-864998aa5984.png)
+
+참고링크 : https://github.com/mktk1117/six_wheel_robot/wiki/Communication-between-Raspberry-Pi-and-PC-(ROS)
