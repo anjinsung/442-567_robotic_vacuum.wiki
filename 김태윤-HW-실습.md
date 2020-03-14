@@ -92,6 +92,8 @@ http://blog.daum.net/_blog/BlogTypeView.do?blogid=0ZPt7&articleno=2739&_bloghome
 
 https://youtu.be/AkJAADH8Nwk
 
+![](https://user-images.githubusercontent.com/52625568/76684571-53f1e500-6650-11ea-8686-1c15bec5bcf8.jpg)
+
 이슈
 
 모터 출력이 너무 약함 -> 모터 드라이버 전원 인가용 충전 가능 배터리 필요
