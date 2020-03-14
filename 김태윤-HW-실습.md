@@ -91,3 +91,11 @@ http://blog.daum.net/_blog/BlogTypeView.do?blogid=0ZPt7&articleno=2739&_bloghome
 결과 
 
 https://youtu.be/AkJAADH8Nwk
+
+이슈
+
+모터 출력이 너무 약함 -> 모터 드라이버 전원 인가용 충전 가능 배터리 필요
+
+각 모터 출력이 상이함 -> 보정중
+
+청소기 모듈 -> 제작중
